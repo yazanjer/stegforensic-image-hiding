@@ -1,0 +1,113 @@
+{
+ "run": "sa-e1_txf_n2-s0-zhunet-s0",
+ "hider": "e1_txf_n2-s0",
+ "detector": "zhunet",
+ "seed": 0,
+ "config": {
+  "steps": 20000,
+  "pairs_per_batch": 16,
+  "lr": 0.001,
+  "lr_drop": 0.1,
+  "drop_at": 0.75,
+  "val_every": 2000
+ },
+ "config_hash": "37caabdf93a6409e",
+ "hours": 1.3185956086052788,
+ "env": {
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "numpy": "2.1.2",
+  "commit": "bdd4a15e4597b54f4fbb2079304dcba798842c96",
+  "gpu": "NVIDIA A40",
+  "PIL": "11.0.0",
+  "lpips": "?",
+  "pytorch_msssim": "?"
+ },
+ "gen": {
+  "hider": "e1_txf_n2-s0",
+  "weights": {
+   "path": "e1_txf_n2-s0_final.pt",
+   "step": 10000,
+   "config_hash": "a302f7a1559a5524"
+  },
+  "sets": {
+   "train": {
+    "n": 20000,
+    "stego_psnr_mean": 35.439012300395966,
+    "identical_to_cover": 0
+   },
+   "dval": {
+    "n": 2000,
+    "stego_psnr_mean": 35.36915609359741,
+    "identical_to_cover": 0
+   },
+   "coco": {
+    "n": 2000,
+    "stego_psnr_mean": 35.071518385887146,
+    "identical_to_cover": 0
+   },
+   "div2k": {
+    "n": 100,
+    "stego_psnr_mean": 34.339633808135986,
+    "identical_to_cover": 0
+   },
+   "boss": {
+    "n": 1000,
+    "stego_psnr_mean": 36.671414178848266,
+    "identical_to_cover": 0
+   }
+  },
+  "env": {
+   "python": "3.12.3",
+   "torch": "2.8.0+cu128",
+   "cuda": "12.8",
+   "cudnn": 91002,
+   "numpy": "2.1.2",
+   "commit": "bdd4a15e4597b54f4fbb2079304dcba798842c96",
+   "gpu": "NVIDIA A40",
+   "PIL": "11.0.0",
+   "lpips": "?",
+   "pytorch_msssim": "?"
+  }
+ },
+ "test": {
+  "coco": {
+   "n": 4000,
+   "auc": 1.0,
+   "p_e": 0.0,
+   "acc": 1.0,
+   "fpr_at_tpr50": 0.0,
+   "fnr_at_fpr05": 0.0,
+   "auc_ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "div2k": {
+   "n": 200,
+   "auc": 1.0,
+   "p_e": 0.0,
+   "acc": 1.0,
+   "fpr_at_tpr50": 0.0,
+   "fnr_at_fpr05": 0.0,
+   "auc_ci95": [
+    1.0,
+    1.0
+   ]
+  },
+  "boss": {
+   "n": 2000,
+   "auc": 1.0,
+   "p_e": 0.0,
+   "acc": 1.0,
+   "fpr_at_tpr50": 0.0,
+   "fnr_at_fpr05": 0.0,
+   "auc_ci95": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+run: e2_abl_nofreq
+inherit: e2_base.yaml
+freq: {weight: 0.0}

@@ -1,0 +1,24 @@
+# Shared recipe for every (StegForensic) run. Frozen in PREREGISTRATION.md before the
+# first main launch; per-run files change only the switch they ablate.
+inherit: e1_base.yaml        # paper-1 recipe: data, crops, batch 16, JPEG Q~U{50..95}, bf16, AdamW
+n_secrets: 1
+model: {kind: stegforensic, domain: hybrid, band_selector: true, learn_mixing: true, band_init: 3.0}
+loss: {lpips: 0.5, msssim: 0.25, linf: 0.05, rec: 1.0, drift: 0.1}   # paper-1 TransXFuse objective
+init: {from: e1, run: e1_txf_n1, checkpoint: final}                    # seed s starts from e1_txf_n1-s<s>
+adv: {detectors: [srnet, zhunet], weight: 0.01, start: 1000, ramp: 2000, lr: 1.0e-3}   # weight: pilot P2
+freq: {weight: 30.0, weights: [4.0, 1.0, 4.0]}                          # L_freq: low / mid / high band weights
+train:
+  steps: 10000
+  lr: 1.0e-4                 # fine-tuning lr (paper 1 trained from scratch at 3e-4)
+  lr_min: 1.0e-6
+  warmup: 500
+  micro_batches: 2           # RTX 4090 (24 GB): paper-1 TransXFuse N=1 peaked at 34 GB with 16 covers per pass
+  workers: 10
+  log_every: 200
+val: {every: 1000, groups: 128, jpeg_q: 75, batch: 16}
+eval:
+  checkpoints: [final]       # the final checkpoint is the reported model (no selection)
+  channels: [png, jpeg90, jpeg75, jpeg50]
+  coco_groups: 1000
+  div2k_groups: 100
+  batch: 16

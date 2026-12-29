@@ -1,0 +1,140 @@
+{
+ "run": "e2_abl_advsrnet-s0",
+ "config_hash": "b8b8fb646fffc606",
+ "env": {
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "numpy": "2.1.2",
+  "commit": "ef1e27b9c170ff9460bd9fcb0b4aa07d997b987a",
+  "gpu": "NVIDIA A40",
+  "PIL": "11.0.0",
+  "lpips": "?",
+  "pytorch_msssim": "?"
+ },
+ "sets": [
+  {
+   "name": "coco",
+   "images": 4000,
+   "groups": 1000,
+   "files_sha1": "0e15dcdfbe1cb9dbf2ce0ed56d2fbdae5a442c30"
+  },
+  {
+   "name": "div2k",
+   "images": 100,
+   "groups": 100,
+   "files_sha1": "2a7af48832129f95cbfc69437beadcfd4e7042f5"
+  }
+ ],
+ "channels": [
+  "png",
+  "jpeg90",
+  "jpeg75",
+  "jpeg50"
+ ],
+ "checkpoints": {
+  "final": {
+   "step": 10000,
+   "status": "finished",
+   "summary": {
+    "coco|png": {
+     "n": 1000,
+     "stego_psnr": 38.54728116226196,
+     "stego_ssim": 0.9676215618252754,
+     "stego_lpips": 0.004501785689382814,
+     "stego_linf255": 24.017003025054933,
+     "rec1_psnr": 26.606717082977294,
+     "rec1_ssim": 0.8475354471206665,
+     "rec1_lpips": 0.059288591388612984,
+     "rec_psnr_mean": 26.606717082977294,
+     "rec_ssim_mean": 0.8475354471206665
+    },
+    "coco|jpeg90": {
+     "n": 1000,
+     "stego_psnr": 38.54728116226196,
+     "stego_ssim": 0.9676215618252754,
+     "stego_lpips": 0.004501785689382814,
+     "stego_linf255": 24.017003025054933,
+     "rec1_psnr": 20.550631731987,
+     "rec1_ssim": 0.5608088981360198,
+     "rec1_lpips": 0.22648347952216863,
+     "rec_psnr_mean": 20.550631731987,
+     "rec_ssim_mean": 0.5608088981360198
+    },
+    "coco|jpeg75": {
+     "n": 1000,
+     "stego_psnr": 38.54728116226196,
+     "stego_ssim": 0.9676215618252754,
+     "stego_lpips": 0.004501785689382814,
+     "stego_linf255": 24.017003025054933,
+     "rec1_psnr": 17.097837697982786,
+     "rec1_ssim": 0.353076549962163,
+     "rec1_lpips": 0.429841278269887,
+     "rec_psnr_mean": 17.097837697982786,
+     "rec_ssim_mean": 0.353076549962163
+    },
+    "coco|jpeg50": {
+     "n": 1000,
+     "stego_psnr": 38.54728116226196,
+     "stego_ssim": 0.9676215618252754,
+     "stego_lpips": 0.004501785689382814,
+     "stego_linf255": 24.017003025054933,
+     "rec1_psnr": 14.180145336151122,
+     "rec1_ssim": 0.2207063593044877,
+     "rec1_lpips": 0.5784004150032998,
+     "rec_psnr_mean": 14.180145336151122,
+     "rec_ssim_mean": 0.2207063593044877
+    },
+    "div2k|png": {
+     "n": 100,
+     "stego_psnr": 37.391466331481936,
+     "stego_ssim": 0.9701943814754486,
+     "stego_lpips": 0.004810728617594577,
+     "stego_linf255": 24.150002870559693,
+     "rec1_psnr": 25.21251079559326,
+     "rec1_ssim": 0.8430599123239517,
+     "rec1_lpips": 0.06968159202486277,
+     "rec_psnr_mean": 25.21251079559326,
+     "rec_ssim_mean": 0.8430599123239517
+    },
+    "div2k|jpeg90": {
+     "n": 100,
+     "stego_psnr": 37.391466331481936,
+     "stego_ssim": 0.9701943814754486,
+     "stego_lpips": 0.004810728617594577,
+     "stego_linf255": 24.150002870559693,
+     "rec1_psnr": 19.217826023101807,
+     "rec1_ssim": 0.514535702764988,
+     "rec1_lpips": 0.2535083620250225,
+     "rec_psnr_mean": 19.217826023101807,
+     "rec_ssim_mean": 0.514535702764988
+    },
+    "div2k|jpeg75": {
+     "n": 100,
+     "stego_psnr": 37.391466331481936,
+     "stego_ssim": 0.9701943814754486,
+     "stego_lpips": 0.004810728617594577,
+     "stego_linf255": 24.150002870559693,
+     "rec1_psnr": 16.513628396987915,
+     "rec1_ssim": 0.3504678554832935,
+     "rec1_lpips": 0.4016206170618534,
+     "rec_psnr_mean": 16.513628396987915,
+     "rec_ssim_mean": 0.3504678554832935
+    },
+    "div2k|jpeg50": {
+     "n": 100,
+     "stego_psnr": 37.391466331481936,
+     "stego_ssim": 0.9701943814754486,
+     "stego_lpips": 0.004810728617594577,
+     "stego_linf255": 24.150002870559693,
+     "rec1_psnr": 14.047612552642823,
+     "rec1_ssim": 0.2185678418725729,
+     "rec1_lpips": 0.5516845825314521,
+     "rec_psnr_mean": 14.047612552642823,
+     "rec_ssim_mean": 0.2185678418725729
+    }
+   }
+  }
+ }
+}

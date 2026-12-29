@@ -1,0 +1,122 @@
+[
+ {
+  "step": 2000,
+  "loss": 0.0029143798165023327,
+  "lr": 0.001,
+  "time": 509.44610381126404,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 4000,
+  "loss": 5.969034333475065e-08,
+  "lr": 0.001,
+  "time": 977.8057560920715,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 6000,
+  "loss": 2.204926128832052e-12,
+  "lr": 0.001,
+  "time": 1446.2082121372223,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 8000,
+  "loss": 0.0008607857162132859,
+  "lr": 0.001,
+  "time": 1914.6580867767334,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 10000,
+  "loss": 2.98144406940537e-08,
+  "lr": 0.001,
+  "time": 2382.9440248012543,
+  "dval_n": 4000,
+  "dval_auc": 0.9999935,
+  "dval_p_e": 0.00075,
+  "dval_acc": 0.99575,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 12000,
+  "loss": 2.288904579472728e-05,
+  "lr": 0.001,
+  "time": 2851.429347038269,
+  "dval_n": 4000,
+  "dval_auc": 0.99999975,
+  "dval_p_e": 0.00024999999999997247,
+  "dval_acc": 0.99975,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 14000,
+  "loss": 6.306732913685664e-12,
+  "lr": 0.001,
+  "time": 3320.776400089264,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 0.99975,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 16000,
+  "loss": 8.902588735648642e-12,
+  "lr": 0.0001,
+  "time": 3789.0526609420776,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 18000,
+  "loss": 4.8506473143694606e-11,
+  "lr": 0.0001,
+  "time": 4257.388913154602,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ },
+ {
+  "step": 20000,
+  "loss": 9.217140939377089e-13,
+  "lr": 0.0001,
+  "time": 4725.8637800216675,
+  "dval_n": 4000,
+  "dval_auc": 1.0,
+  "dval_p_e": 0.0,
+  "dval_acc": 1.0,
+  "dval_fpr_at_tpr50": 0.0,
+  "dval_fnr_at_fpr05": 0.0
+ }
+]

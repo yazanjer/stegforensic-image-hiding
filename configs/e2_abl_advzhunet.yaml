@@ -1,0 +1,3 @@
+run: e2_abl_advzhunet
+inherit: e2_base.yaml
+adv: {detectors: [zhunet]}

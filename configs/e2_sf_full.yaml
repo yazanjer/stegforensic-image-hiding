@@ -1,0 +1,3 @@
+run: e2_sf_full
+inherit: e2_base.yaml
+

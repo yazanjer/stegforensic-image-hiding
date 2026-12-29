@@ -1,0 +1,140 @@
+{
+ "run": "e2_abl_advnone-s0",
+ "config_hash": "05458013cf31c56c",
+ "env": {
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "numpy": "2.1.2",
+  "commit": "ef1e27b9c170ff9460bd9fcb0b4aa07d997b987a",
+  "gpu": "NVIDIA A40",
+  "PIL": "11.0.0",
+  "lpips": "?",
+  "pytorch_msssim": "?"
+ },
+ "sets": [
+  {
+   "name": "coco",
+   "images": 4000,
+   "groups": 1000,
+   "files_sha1": "0e15dcdfbe1cb9dbf2ce0ed56d2fbdae5a442c30"
+  },
+  {
+   "name": "div2k",
+   "images": 100,
+   "groups": 100,
+   "files_sha1": "2a7af48832129f95cbfc69437beadcfd4e7042f5"
+  }
+ ],
+ "channels": [
+  "png",
+  "jpeg90",
+  "jpeg75",
+  "jpeg50"
+ ],
+ "checkpoints": {
+  "final": {
+   "step": 10000,
+   "status": "finished",
+   "summary": {
+    "coco|png": {
+     "n": 1000,
+     "stego_psnr": 36.64966708183289,
+     "stego_ssim": 0.9453192065954208,
+     "stego_lpips": 0.002430764010496205,
+     "stego_linf255": 20.980003438949584,
+     "rec1_psnr": 32.033165727615355,
+     "rec1_ssim": 0.9362620694041253,
+     "rec1_lpips": 0.014175044705625623,
+     "rec_psnr_mean": 32.033165727615355,
+     "rec_ssim_mean": 0.9362620694041253
+    },
+    "coco|jpeg90": {
+     "n": 1000,
+     "stego_psnr": 36.64966708183289,
+     "stego_ssim": 0.9453192065954208,
+     "stego_lpips": 0.002430764010496205,
+     "stego_linf255": 20.980003438949584,
+     "rec1_psnr": 23.023961805343628,
+     "rec1_ssim": 0.6795690793395043,
+     "rec1_lpips": 0.12749684505164624,
+     "rec_psnr_mean": 23.023961805343628,
+     "rec_ssim_mean": 0.6795690793395043
+    },
+    "coco|jpeg75": {
+     "n": 1000,
+     "stego_psnr": 36.64966708183289,
+     "stego_ssim": 0.9453192065954208,
+     "stego_lpips": 0.002430764010496205,
+     "stego_linf255": 20.980003438949584,
+     "rec1_psnr": 17.857093358039855,
+     "rec1_ssim": 0.527224937774241,
+     "rec1_lpips": 0.29289462730288507,
+     "rec_psnr_mean": 17.857093358039855,
+     "rec_ssim_mean": 0.527224937774241
+    },
+    "coco|jpeg50": {
+     "n": 1000,
+     "stego_psnr": 36.64966708183289,
+     "stego_ssim": 0.9453192065954208,
+     "stego_lpips": 0.002430764010496205,
+     "stego_linf255": 20.980003438949584,
+     "rec1_psnr": 12.499402779579162,
+     "rec1_ssim": 0.26818453493714334,
+     "rec1_lpips": 0.6166879932582379,
+     "rec_psnr_mean": 12.499402779579162,
+     "rec_ssim_mean": 0.26818453493714334
+    },
+    "div2k|png": {
+     "n": 100,
+     "stego_psnr": 35.69956920623779,
+     "stego_ssim": 0.9517425835132599,
+     "stego_lpips": 0.002502334655728191,
+     "stego_linf255": 21.80000217437744,
+     "rec1_psnr": 30.587158432006834,
+     "rec1_ssim": 0.9344644010066986,
+     "rec1_lpips": 0.01711305456236005,
+     "rec_psnr_mean": 30.587158432006834,
+     "rec_ssim_mean": 0.9344644010066986
+    },
+    "div2k|jpeg90": {
+     "n": 100,
+     "stego_psnr": 35.69956920623779,
+     "stego_ssim": 0.9517425835132599,
+     "stego_lpips": 0.002502334655728191,
+     "stego_linf255": 21.80000217437744,
+     "rec1_psnr": 21.525712966918945,
+     "rec1_ssim": 0.637476010620594,
+     "rec1_lpips": 0.15098916105926036,
+     "rec_psnr_mean": 21.525712966918945,
+     "rec_ssim_mean": 0.637476010620594
+    },
+    "div2k|jpeg75": {
+     "n": 100,
+     "stego_psnr": 35.69956920623779,
+     "stego_ssim": 0.9517425835132599,
+     "stego_lpips": 0.002502334655728191,
+     "stego_linf255": 21.80000217437744,
+     "rec1_psnr": 17.737680521011352,
+     "rec1_ssim": 0.5088223421573639,
+     "rec1_lpips": 0.28333738565444944,
+     "rec_psnr_mean": 17.737680521011352,
+     "rec_ssim_mean": 0.5088223421573639
+    },
+    "div2k|jpeg50": {
+     "n": 100,
+     "stego_psnr": 35.69956920623779,
+     "stego_ssim": 0.9517425835132599,
+     "stego_lpips": 0.002502334655728191,
+     "stego_linf255": 21.80000217437744,
+     "rec1_psnr": 12.721336431503296,
+     "rec1_ssim": 0.2511184848845005,
+     "rec1_lpips": 0.5869363081455231,
+     "rec_psnr_mean": 12.721336431503296,
+     "rec_ssim_mean": 0.2511184848845005
+    }
+   }
+  }
+ }
+}

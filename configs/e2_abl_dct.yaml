@@ -1,0 +1,3 @@
+run: e2_abl_dct
+inherit: e2_base.yaml
+model: {domain: dct}

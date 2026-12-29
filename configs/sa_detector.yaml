@@ -1,0 +1,7 @@
+# Fresh detector training (stegforensic.detect), identical for every hider and detector.
+steps: 20000            # x 16 pairs = 320k pairs = 16 passes over the 20k training pairs
+pairs_per_batch: 16
+lr: 1.0e-3              # Adamax, as in the SRNet paper
+lr_drop: 0.1
+drop_at: 0.75
+val_every: 2000

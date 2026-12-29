@@ -1,0 +1,140 @@
+{
+ "run": "e2_pilot_adv0p01-s0",
+ "config_hash": "61842d4978ef9dca",
+ "env": {
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "numpy": "2.1.2",
+  "commit": "887afd67b78351cb9c318b8c4989ff640aded1cb",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "PIL": "11.0.0",
+  "lpips": "?",
+  "pytorch_msssim": "?"
+ },
+ "sets": [
+  {
+   "name": "coco",
+   "images": 4000,
+   "groups": 1000,
+   "files_sha1": "0e15dcdfbe1cb9dbf2ce0ed56d2fbdae5a442c30"
+  },
+  {
+   "name": "div2k",
+   "images": 100,
+   "groups": 100,
+   "files_sha1": "2a7af48832129f95cbfc69437beadcfd4e7042f5"
+  }
+ ],
+ "channels": [
+  "png",
+  "jpeg90",
+  "jpeg75",
+  "jpeg50"
+ ],
+ "checkpoints": {
+  "final": {
+   "step": 2000,
+   "status": "finished",
+   "summary": {
+    "coco|png": {
+     "n": 1000,
+     "stego_psnr": 38.41606607627869,
+     "stego_ssim": 0.9668976571559906,
+     "stego_lpips": 0.0042948008922394365,
+     "stego_linf255": 23.36400261592865,
+     "rec1_psnr": 27.31019549751282,
+     "rec1_ssim": 0.8659567922353745,
+     "rec1_lpips": 0.050328225186094644,
+     "rec_psnr_mean": 27.31019549751282,
+     "rec_ssim_mean": 0.8659567922353745
+    },
+    "coco|jpeg90": {
+     "n": 1000,
+     "stego_psnr": 38.41606607627869,
+     "stego_ssim": 0.9668976571559906,
+     "stego_lpips": 0.0042948008922394365,
+     "stego_linf255": 23.36400261592865,
+     "rec1_psnr": 19.826097672462463,
+     "rec1_ssim": 0.5307571169286966,
+     "rec1_lpips": 0.2602313032373786,
+     "rec_psnr_mean": 19.826097672462463,
+     "rec_ssim_mean": 0.5307571169286966
+    },
+    "coco|jpeg75": {
+     "n": 1000,
+     "stego_psnr": 38.41606607627869,
+     "stego_ssim": 0.9668976571559906,
+     "stego_lpips": 0.0042948008922394365,
+     "stego_linf255": 23.36400261592865,
+     "rec1_psnr": 17.318751958847045,
+     "rec1_ssim": 0.3843576571345329,
+     "rec1_lpips": 0.4262073587924242,
+     "rec_psnr_mean": 17.318751958847045,
+     "rec_ssim_mean": 0.3843576571345329
+    },
+    "coco|jpeg50": {
+     "n": 1000,
+     "stego_psnr": 38.41606607627869,
+     "stego_ssim": 0.9668976571559906,
+     "stego_lpips": 0.0042948008922394365,
+     "stego_linf255": 23.36400261592865,
+     "rec1_psnr": 14.448132189750671,
+     "rec1_ssim": 0.25684179085493086,
+     "rec1_lpips": 0.5555244166553021,
+     "rec_psnr_mean": 14.448132189750671,
+     "rec_ssim_mean": 0.25684179085493086
+    },
+    "div2k|png": {
+     "n": 100,
+     "stego_psnr": 37.19295230865478,
+     "stego_ssim": 0.9694532215595245,
+     "stego_lpips": 0.004546808280283585,
+     "stego_linf255": 23.52000220298767,
+     "rec1_psnr": 26.078702754974366,
+     "rec1_ssim": 0.8654186207056046,
+     "rec1_lpips": 0.05610104708001017,
+     "rec_psnr_mean": 26.078702754974366,
+     "rec_ssim_mean": 0.8654186207056046
+    },
+    "div2k|jpeg90": {
+     "n": 100,
+     "stego_psnr": 37.19295230865478,
+     "stego_ssim": 0.9694532215595245,
+     "stego_lpips": 0.004546808280283585,
+     "stego_linf255": 23.52000220298767,
+     "rec1_psnr": 18.63908579826355,
+     "rec1_ssim": 0.4926193732023239,
+     "rec1_lpips": 0.28265405774116514,
+     "rec_psnr_mean": 18.63908579826355,
+     "rec_ssim_mean": 0.4926193732023239
+    },
+    "div2k|jpeg75": {
+     "n": 100,
+     "stego_psnr": 37.19295230865478,
+     "stego_ssim": 0.9694532215595245,
+     "stego_lpips": 0.004546808280283585,
+     "stego_linf255": 23.52000220298767,
+     "rec1_psnr": 16.696720333099364,
+     "rec1_ssim": 0.36850720569491385,
+     "rec1_lpips": 0.4062719759345055,
+     "rec_psnr_mean": 16.696720333099364,
+     "rec_ssim_mean": 0.36850720569491385
+    },
+    "div2k|jpeg50": {
+     "n": 100,
+     "stego_psnr": 37.19295230865478,
+     "stego_ssim": 0.9694532215595245,
+     "stego_lpips": 0.004546808280283585,
+     "stego_linf255": 23.52000220298767,
+     "rec1_psnr": 14.322259702682494,
+     "rec1_ssim": 0.24785124562680722,
+     "rec1_lpips": 0.5354852765798569,
+     "rec_psnr_mean": 14.322259702682494,
+     "rec_ssim_mean": 0.24785124562680722
+    }
+   }
+  }
+ }
+}

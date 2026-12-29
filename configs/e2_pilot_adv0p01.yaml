@@ -1,0 +1,5 @@
+run: e2_pilot_adv0p01
+inherit: e2_base.yaml
+adv: {weight: 0.01, start: 500, ramp: 500}
+train: {steps: 2000}
+val: {every: 500}

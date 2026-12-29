@@ -1,0 +1,3 @@
+run: e2_abl_pixel
+inherit: e2_base.yaml
+model: {domain: pixel}

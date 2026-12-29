@@ -1,0 +1,99 @@
+{
+ "run": "sa-e1_txf_n1-s0-zhunet-s99",
+ "hider": "e1_txf_n1-s0",
+ "detector": "zhunet",
+ "seed": 99,
+ "config": {
+  "steps": 4000,
+  "pairs_per_batch": 16,
+  "lr": 0.001,
+  "lr_drop": 0.1,
+  "drop_at": 0.75,
+  "val_every": 1000
+ },
+ "config_hash": "7a9119ed965bd964",
+ "hours": 0.11144926190376282,
+ "env": {
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91002,
+  "numpy": "2.1.2",
+  "commit": "67161b7e0327e92f4e2d4e15c558fc7df8c0adb1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "PIL": "11.0.0",
+  "lpips": "?",
+  "pytorch_msssim": "?"
+ },
+ "gen": {
+  "hider": "e1_txf_n1-s0",
+  "weights": {
+   "path": "e1_txf_n1-s0_final.pt",
+   "step": 10000,
+   "config_hash": "fb19a2ca68c86cdf"
+  },
+  "sets": {
+   "train": {
+    "n": 20000,
+    "stego_psnr_mean": 34.83939083356857,
+    "identical_to_cover": 0
+   },
+   "dval": {
+    "n": 2000,
+    "stego_psnr_mean": 34.774314461708066,
+    "identical_to_cover": 0
+   },
+   "coco": {
+    "n": 2000,
+    "stego_psnr_mean": 34.40588150501251,
+    "identical_to_cover": 0
+   },
+   "div2k": {
+    "n": 100,
+    "stego_psnr_mean": 33.71157764434815,
+    "identical_to_cover": 0
+   },
+   "boss": {
+    "missing": true
+   }
+  },
+  "env": {
+   "python": "3.12.3",
+   "torch": "2.8.0+cu128",
+   "cuda": "12.8",
+   "cudnn": 91002,
+   "numpy": "2.1.2",
+   "commit": "67161b7e0327e92f4e2d4e15c558fc7df8c0adb1",
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "PIL": "11.0.0",
+   "lpips": "?",
+   "pytorch_msssim": "?"
+  }
+ },
+ "test": {
+  "coco": {
+   "n": 4000,
+   "auc": 0.99999925,
+   "p_e": 0.0004999999999999725,
+   "acc": 0.9995,
+   "fpr_at_tpr50": 0.0,
+   "fnr_at_fpr05": 0.0,
+   "auc_ci95": [
+    0.999997,
+    1.0
+   ]
+  },
+  "div2k": {
+   "n": 200,
+   "auc": 0.99865,
+   "p_e": 0.01,
+   "acc": 0.99,
+   "fpr_at_tpr50": 0.0,
+   "fnr_at_fpr05": 0.0,
+   "auc_ci95": [
+    0.9952,
+    1.0
+   ]
+  }
+ }
+}

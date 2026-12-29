@@ -1,0 +1,4 @@
+run: e2_abl_scratch
+inherit: e2_base.yaml
+init: {from: scratch}
+train: {lr: 3.0e-4, lr_min: 3.0e-6, warmup: 1000, curriculum: {hold: 1000, ramp: 2000}}

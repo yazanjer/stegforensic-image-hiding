@@ -1,0 +1,3 @@
+run: e2_abl_advsrnet
+inherit: e2_base.yaml
+adv: {detectors: [srnet]}

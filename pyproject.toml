@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stegforensic"
+version = "0.1.0"
+description = "StegForensic, frequency-aware deep steganography with adversarial anti-steganalysis (extends TransXFuse)"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy>=1.24", "scipy>=1.10", "pillow>=10.0", "pyyaml>=6.0", "lpips==0.1.4",
+                "pytorch-msssim==1.0.0", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
